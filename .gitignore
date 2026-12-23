@@ -1,0 +1,17 @@
+# Keil MDK build output and local session state
+*.uvguix.*
+*.uvgui.*
+*.o
+*.d
+*.axf
+*.dep
+*.lnp
+*.map
+*.build_log.htm
+*.htm
+*.bak
+*.crf
+*.lst
+Thumbs.db
+.DS_Store
+/.git-local/
