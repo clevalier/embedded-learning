@@ -1,0 +1,1 @@
+P19  默认 PF6 闪烁。将 User/main.c 的 RUN_THREE_LEDS 改成 1 并重新编译，可观察 PF6、PF7、PF8 依次闪烁。GPIOF_ODR 地址 0x40021414，第 6 位的别名地址 0x42428298。调试时可观察 ODR 的第 6 位。PFin 读取 IDR 的实际输入电平。
